@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Конвертер розкладки</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Конвертер розкладки</h1>
+
+    <div class="panels">
+      <div class="panel">
+        <select id="sourceLayout">
+          <option value="en" selected>English</option>
+          <option value="uk">Українська</option>
+          <option value="ru">Русский</option>
+        </select>
+
+        <div class="bar">
+          <label for="inputText">Введений текст</label>
+          <div class="buttons">
+            <button type="button" id="pasteInput">Вставити</button>
+          </div>
+        </div>
+
+        <textarea id="inputText"></textarea>
+      </div>
+
+      <div class="panel">
+        <select id="targetLayout">
+          <option value="en">English</option>
+          <option value="uk" selected>Українська</option>
+          <option value="ru">Русский</option>
+        </select>
+
+        <div class="bar">
+          <label for="outputText">Результат</label>
+          <div class="buttons">
+            <button type="button" id="copyOutput">Копіювати</button>
+          </div>
+        </div>
+
+        <textarea id="outputText" readonly></textarea>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
